@@ -13,6 +13,6 @@ repositories {
 kotlin {
     wasmWasi {
         binaries.executable()
-        nodejs()
+        wasmtime()
     }
 }
